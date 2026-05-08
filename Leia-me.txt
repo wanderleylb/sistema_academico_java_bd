@@ -1,0 +1,86 @@
+1. Baixar o Driver JDBC MySQL
+
+Baixe o:
+
+MySQL Connector/J
+
+https://dev.mysql.com/downloads/connector/j/?utm_source=chatgpt.com
+
+2. Extrair o arquivo ZIP
+
+Após extrair, procure o arquivo:
+
+mysql-connector-j-8.4.0.jar
+
+3. Abrir o Eclipse
+
+Abra seu projeto:
+
+SistemaAcademico
+4. Adicionar o JAR ao Projeto
+Clique com botão direito no projeto
+Build Path
+
+Configure Build Path
+
+5. Adicionar Biblioteca
+
+Na aba:
+
+Libraries
+
+Clique em:
+
+Add External JARs
+
+6. Selecione o arquivo
+mysql-connector-j-8.4.0.jar
+
+
+
+------------------------------------------------
+
+Maneira mais fácil no Eclipse
+Método recomendado
+1. Localize o arquivo .jar
+
+Exemplo:
+
+mysql-connector-j-8.4.0.jar
+2. Abra o Eclipse
+3. No painel do projeto
+
+Arraste o .jar diretamente para dentro do projeto.
+
+Exemplo:
+
+SistemaAcademico
+4. Eclipse perguntará
+Copy files
+
+Clique:
+
+OK
+5. Agora clique com botão direito no .jar
+
+↓
+
+Build Path
+
+↓
+
+Add to Build Path
+Pronto
+
+A biblioteca será adicionada automaticamente.
+
+
+Obs.:
+Deve extrar o arquivo zip e adionar o arquivo que está dentro dela:
+mysql-connector-j-8.4.0.jar
+
+
+
+
+
+
